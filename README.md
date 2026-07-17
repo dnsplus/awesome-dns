@@ -44,6 +44,7 @@
 - dig
 - nslookup
 - [DNSPerf & ResPerf](https://nominum.com/measurement-tools/) - DNSPerf and ResPerf are free tools developed by Nominum that make it simple to gather accurate latency and throughput metrics for Domain Name Service (DNS).
+- [Valla DNS](https://valladns.com) - Free, no-signup web tools for DNS lookups, global propagation, WHOIS, SSL and email health (SPF/DKIM/DMARC).
 
 ## Libraries
 
