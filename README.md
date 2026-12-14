@@ -44,6 +44,7 @@
 - dig
 - nslookup
 - [DNSPerf & ResPerf](https://nominum.com/measurement-tools/) - DNSPerf and ResPerf are free tools developed by Nominum that make it simple to gather accurate latency and throughput metrics for Domain Name Service (DNS).
+- [QuorumProof SPF Record Checker](https://quorumproof.com/tools/spf-checker/) - Free browser lookup and draft validator for SPF TXT records, include chains, and RFC 7208 DNS lookup limits.
 
 ## Libraries
 
